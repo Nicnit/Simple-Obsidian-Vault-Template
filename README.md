@@ -22,7 +22,6 @@
 
 Not needed but worth considering:
 - I don't use all of these, and don't fully utilise those that I do use
-- Cmd/Cntrl + left click to open in Community Plugins
 
 - [Calendar](obsidian://show-plugin?id=calendar)
 - [Excalidraw](obsidian://show-plugin?id=obsidian-excalidraw-plugin) - Great
