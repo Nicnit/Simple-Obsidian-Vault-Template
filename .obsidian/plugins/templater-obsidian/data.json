@@ -1,0 +1,8 @@
+{
+  "command_timeout": 5,
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": false,
+  "enable_system_commands": false,
+  "syntax_highlighting": true,
+  "templates_folder": "99 Templates"
+}

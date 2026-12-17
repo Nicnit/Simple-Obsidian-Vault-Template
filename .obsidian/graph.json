@@ -1,0 +1,14 @@
+{
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "centerStrength": 0.155310087836039,
+  "repelStrength": 20,
+  "linkStrength": 0.544982698961938,
+  "linkDistance": 75
+}
